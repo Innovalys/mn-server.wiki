@@ -1,9 +1,9 @@
 ## Manga search
-* URI : **/manga/search/{source}/{request}/?**
+* URI : /manga/search/**{source}**/**{request}**/?
 * Method : **GET**
 
 ## Manga info
-* URI : **/manga/{source}/{id-source}/?**
+* URI : /manga/**{source}**/**{id-source}**/?
 * Method : **GET**
 
 ### Exemple request
@@ -45,7 +45,7 @@ URI : ``/manga/mangareader.net/naruto``
 ```
 
 ## Manga chapter
-* URI : **/manga/{source}/{id-source}/{chapter number}/?**
+* URI : /manga/**{source}**/**{id-source}**/**{chapter number}**/?
 * Method : **GET**
 
 ### Exemple request
@@ -166,7 +166,7 @@ URI : ``/manga/mangareader.net/naruto/3``
 ```
 
 ## Manga info by ID
-* URI : **/manga/id/{id}/?**
+* URI : /manga/id/**{id}**/?
 * Method : **GET**
 
 ### Exemple request
@@ -208,7 +208,7 @@ URI : ``/manga/id/36``
 ```
 
 ## Manga chapter by ID
-* URI : **/manga/id/{id}/{chapter number}?**
+* URI : /manga/id/**{id}**/**{chapter number}**?
 * Method : **GET**
 
 ### Exemple request
