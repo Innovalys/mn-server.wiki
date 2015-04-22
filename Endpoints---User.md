@@ -1,5 +1,5 @@
 ## User creation
-* URI : **/user/?**
+* URI : /user/?
 * Method : **PUT**
 * body : 
 ```javascript
@@ -42,7 +42,7 @@ Body :
 ```
 
 ## User informations 
-* URI : **/user/{id}/?**
+* URI : /user/**{id}**/?
 * Method : **GET**
 
 ### Exemple request
