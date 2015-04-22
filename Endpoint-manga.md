@@ -3,7 +3,7 @@
 * Method : **GET**
 
 ## Manga info
-* URI : **/manga/{source}/{id}/?**
+* URI : **/manga/{source}/{id-source}/?**
 * Method : **GET**
 
 ### Exemple request
@@ -39,6 +39,127 @@ URI : ``/manga/mangareader.net/naruto``
             "shounen",
             "super-power",
             "supernatural"
+        ]
+    }
+}
+```
+
+## Manga chapter
+* URI : **/manga/{source}/{id-source}/{chapter number}/?**
+* Method : **GET**
+
+### Exemple request
+**Request :**
+
+URI : ``/manga/mangareader.net/naruto/3``
+
+**Response :**
+```json
+{
+    "error": false,
+    "code": 200,
+    "data": {
+        "id": "4",
+        "title": "Uchiha Sasuke",
+        "page_nb": 0,
+        "source_ID": "3",
+        "pages": [
+            {
+                "page_nb": 1,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_084.jpg"
+            },
+            {
+                "page_nb": 2,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_085.jpg"
+            },
+            {
+                "page_nb": 3,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_086.jpg"
+            },
+            {
+                "page_nb": 4,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_087.jpg"
+            },
+            {
+                "page_nb": 5,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_088.jpg"
+            },
+            {
+                "page_nb": 6,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_089.jpg"
+            },
+            {
+                "page_nb": 7,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_090.jpg"
+            },
+            {
+                "page_nb": 8,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_091.jpg"
+            },
+            {
+                "page_nb": 9,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_092.jpg"
+            },
+            {
+                "page_nb": 10,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_093.jpg"
+            },
+            {
+                "page_nb": 11,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_094.jpg"
+            },
+            {
+                "page_nb": 12,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_095.jpg"
+            },
+            {
+                "page_nb": 13,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_096.jpg"
+            },
+            {
+                "page_nb": 14,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_097.jpg"
+            },
+            {
+                "page_nb": 15,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_098.jpg"
+            },
+            {
+                "page_nb": 16,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_099.jpg"
+            },
+            {
+                "page_nb": 17,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_100.jpg"
+            },
+            {
+                "page_nb": 18,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_101.jpg"
+            },
+            {
+                "page_nb": 19,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_102.jpg"
+            },
+            {
+                "page_nb": 20,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_103.jpg"
+            },
+            {
+                "page_nb": 21,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_104.jpg"
+            },
+            {
+                "page_nb": 22,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_105.jpg"
+            },
+            {
+                "page_nb": 23,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_106.jpg"
+            },
+            {
+                "page_nb": 24,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_107.jpg"
+            }
         ]
     }
 }
@@ -81,6 +202,127 @@ URI : ``/manga/id/36``
             "shounen",
             "super-power",
             "supernatural"
+        ]
+    }
+}
+```
+
+## Manga chapter by ID
+* URI : **/manga/id/{id}/{chapter number}?**
+* Method : **GET**
+
+### Exemple request
+**Request :**
+
+URI : ``/manga/id/1/3``
+
+**Response :**
+```json
+{
+    "error": false,
+    "code": 200,
+    "data": {
+        "id": "4",
+        "title": "Uchiha Sasuke",
+        "page_nb": 0,
+        "source_ID": "3",
+        "pages": [
+            {
+                "page_nb": 1,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_084.jpg"
+            },
+            {
+                "page_nb": 2,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_085.jpg"
+            },
+            {
+                "page_nb": 3,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_086.jpg"
+            },
+            {
+                "page_nb": 4,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_087.jpg"
+            },
+            {
+                "page_nb": 5,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_088.jpg"
+            },
+            {
+                "page_nb": 6,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_089.jpg"
+            },
+            {
+                "page_nb": 7,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_090.jpg"
+            },
+            {
+                "page_nb": 8,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_091.jpg"
+            },
+            {
+                "page_nb": 9,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_092.jpg"
+            },
+            {
+                "page_nb": 10,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_093.jpg"
+            },
+            {
+                "page_nb": 11,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_094.jpg"
+            },
+            {
+                "page_nb": 12,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_095.jpg"
+            },
+            {
+                "page_nb": 13,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_096.jpg"
+            },
+            {
+                "page_nb": 14,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_097.jpg"
+            },
+            {
+                "page_nb": 15,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_098.jpg"
+            },
+            {
+                "page_nb": 16,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_099.jpg"
+            },
+            {
+                "page_nb": 17,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_100.jpg"
+            },
+            {
+                "page_nb": 18,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_101.jpg"
+            },
+            {
+                "page_nb": 19,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_102.jpg"
+            },
+            {
+                "page_nb": 20,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_103.jpg"
+            },
+            {
+                "page_nb": 21,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_104.jpg"
+            },
+            {
+                "page_nb": 22,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_105.jpg"
+            },
+            {
+                "page_nb": 23,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_106.jpg"
+            },
+            {
+                "page_nb": 24,
+                "link": "http://a.mfcdn.net/store/manga/8/01-003.0/compressed/naruto_v01_ch003_107.jpg"
+            }
         ]
     }
 }
