@@ -48,8 +48,7 @@ Body :
 ### Exemple request
 **Request :**
 
-URI :  
-``/user/2``
+URI : ``/user/2``
 
 **Response :**
 ```json
