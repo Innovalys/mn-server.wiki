@@ -208,7 +208,7 @@ URI : ``/manga/id/36``
 ```
 
 ## Manga chapter by ID
-* URI : /manga/id/**{id}**/**{chapter number}**?
+* URI : /manga/id/**{id}**/**{chapter number}**/?
 * Method : **GET**
 
 ### Exemple request
