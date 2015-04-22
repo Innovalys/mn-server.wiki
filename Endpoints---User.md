@@ -6,7 +6,7 @@
 {
       "login" : "user_login",        // Required
       "password" : "user_password",  // Required
-      "email" : "user@mail.net",     // Required
+      "mail" : "user@mail.net",      // Required
       "name" : "optional name"       // Optional
 }
 ```
@@ -21,7 +21,7 @@ Body :
 {
       "login" : "test",
       "password" : "test",
-      "email" : "test@test.net",
+      "mail" : "test@test.net",
       "name" : "optional name"
 }
 ```
