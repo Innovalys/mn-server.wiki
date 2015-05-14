@@ -109,8 +109,32 @@ URI : ``user/manga/mangafox.me/naruto/``
 ## Get manga from user library by ID
 * URI : /user/manga/id/**{id}**/?
 * Method : **GET**
-* TODO
 
+### Exemple request
+**Request :**
+
+URI : ``user/manga/id/26/``
+
+**Response :**
+```json
+{  
+   "error":false,
+   "code":200,
+   "data":{  
+      "id":"26",
+      "title":"Naruto",
+      "chapter_nb":"746",
+      "source_API":"MangaScrapper",
+      "source_URL":"mangafox.me",
+      "source_ID":"naruto",
+      "update_date":"2015-04-28 18:48:00",
+      "release_date":"1998-11-30 18:48:00",
+      "completed":"1",
+      "description":"Twelve years ago, the powerful Nine-Tailed Demon Fox attacked the ninja village of Konohagakure the village hidden in the leaves.\n\r\nThe demon was defeated and sealed into the infant Naruto Uzumaki, by the Fourth Hokage who sacrificed his life to protect the village. <br>\r\nNow, Naruto is the number one most Unpredictable knuckleheaded ninja who's determined to become the next Hokage and be acknowledged by everyone who ever doubted him! From cool fights showing what it really means to be a ninja to fights for things they believe in to hairbrained fun and jokes naruto's adventures have got it all! <br>\r\nWith the will to never give up and a great left hook along with his ninja way: to never go back on his word, will Naruto the former outcast achieve his dream?",
+      "cover":"http:\/\/a.mfcdn.net\/store\/manga\/8\/cover.jpg?1429834645"
+   }
+}
+```
 
 ## Get manga chapter from user library
 * URI : /user/manga/**{source}**/**{id-source}**/**{chapter number}**/?
