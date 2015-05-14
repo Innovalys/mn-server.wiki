@@ -377,3 +377,25 @@ URI : ``/manga/id/1/3``
     }
 }
 ```
+
+## Update manga related informations for the user by ID
+* URI : /user/manga/id/**{id}**/?
+* Method : **POST**
+* values : 
+ * favorite : true or false
+ * note : note between 0 and 5
+ * page : the current user page on the manga, > 0
+
+### Exemple request
+**Request :**
+
+URI : ``/user/manga/id/26``
+**Body:**
+```json
+{ "favorite" : true, "note" : 4 }
+```
+
+**Response :**
+```json
+{}
+```
