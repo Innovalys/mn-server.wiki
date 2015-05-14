@@ -81,6 +81,26 @@ URI : ``user/manga/id/1/``
 }
 ```
 
+## Delete manga from user library by ID
+* URI : /user/manga/**{source}**/**{source-id}**/?
+* Method : **DELETE**
+
+### Exemple request
+**Request :**
+
+URI : ``user/manga/mangafox.me/naruto/``
+
+
+**Response :**
+```json
+{ }
+```
+
+## Delete manga from user library
+* URI : /user/manga/**{source}**/**{source-id}**/?
+* Method : **DELETE**
+* TODO
+
 ## Get manga from user library
 * URI : /user/manga/**{source}**/**{source-id}**/?
 * Method : **GET**
