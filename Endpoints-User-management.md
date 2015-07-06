@@ -382,9 +382,10 @@ URI : ``/manga/id/1/3``
 * URI : /user/manga/id/**{id}**/?
 * Method : **POST**
 * values : 
- * favorite : true or false
+ * favoris : true or false
  * note : note between 0 and 5
  * page : the current user page on the manga, > 0
+ * chapter: the current chapter on the manga, > 0
 
 ### Exemple request
 **Request :**
@@ -392,7 +393,7 @@ URI : ``/manga/id/1/3``
 URI : ``/user/manga/id/26``
 **Body:**
 ```json
-{ "favorite" : true, "note" : 4 }
+{ "favoris" : true, "note" : 4 }
 ```
 
 **Response :**
